@@ -8,8 +8,8 @@
 WiFiClient net;
 MQTTClient client;
 
-String ssid="ProjectWifi";
-String pass="237a27d13B";
+String ssid="SSID";
+String pass="PASSWORD";
 unsigned long lastMillis = 0;
 
 
@@ -58,7 +58,7 @@ void setup()
   lcd.print ("MONITORING");
   lcd.clear(); 
   WiFi.begin(ssid, pass);
-  client.begin("192.168.1.102",net);
+  client.begin("IP Address of the MQTT Server",net);
   client.onMessage(messageReceived);
   connect();
   delay(10); 
