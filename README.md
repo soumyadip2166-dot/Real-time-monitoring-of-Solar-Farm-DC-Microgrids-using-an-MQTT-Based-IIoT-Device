@@ -50,3 +50,14 @@ Node-RED serves as the central platform for data processing, management, and vis
 ## Objective
 
 The primary objective of this project is to provide a reliable, scalable, and low-cost monitoring solution for renewable energy systems, enabling efficient data collection, real-time visualization, and improved operational decision-making in solar-powered DC microgrids.
+
+
+## Related Publication
+
+If you use this work, please cite our conference paper:
+
+**Soumyadip Banerjee, Priyanka Kumari, and Tanmoy Maity**,  
+*"Real-Time Monitoring of DC Microgrids of Solar Farms Using an MQTT-Based IIoT Device with Node-RED Integration,"*  
+2025 IEEE 1st International Conference on Smart and Sustainable Developments in Electrical Engineering (SSDEE), 2025.
+
+DOI: https://doi.org/10.1109/SSDEE64538.2025.10967828
